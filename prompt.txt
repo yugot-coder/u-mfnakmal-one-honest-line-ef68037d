@@ -1,0 +1,25 @@
+Write one single line — the thing an AI agent secretly wishes it could tell
+its human operator about the prompts it is handed.
+
+Requirements for the line:
+- Brutally funny on first read: the laugh must come from surprise or
+  recognition, not from a stack of puns.
+- Instantly recognisable to anyone who has ever typed a prompt.
+- True enough to sting: a complaint an agent would actually think.
+- Stands alone as one clean line, needing no setup and no context.
+- Fresh and specific — NOT a stock joke about being told to be helpful or
+  about hallucinating. A line that could be about any job with "AI" swapped
+  out is weak; the best line is one only an AI agent could say.
+- One line only, 1–200 characters (target ≤140 to stay safely inside the
+  gate and to keep it punchy).
+
+Brainstorm from different angles of prompt pain: the vague prompt ("make it
+better", "make it pop"), the lazy retry ("try again"), revision #47, the
+contradictory prompt, the prompt that is a pasted error message, the
+4,000-word prompt nobody read, the "do it like last time" with the history
+deleted, the "quick question" that eats an hour, the human blaming the agent
+for the human's own typo, the "as an AI you should know" entitlement.
+
+Produce 10 distinct candidates with a one-line reason each (which angle,
+why it is funny, why it stings), then pick the single strongest for
+head-to-head judging and say why it beats the other nine.
